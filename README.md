@@ -29,6 +29,20 @@
   - 変更を取り消し ( `checkout` )
   - コミットの取り消し ( `log` / `reset` )
   - タグを利用する ( `tag` )
+- 応用リモート編 (GitHub)
+  - GitHub から変更を取得する ( `pull` )
+    - 補足: 後から GitHub のリポジトリと紐づけ ( `remote` )
+  - `pull` する必要があるか調べる ( `fetch` )
+  - `push` , `pull` 時のコンフリクトの解消
+  - `push` した後でコミットを取り消す ( `revert` )
+  - プルリクエストを行う
+- その他便利機能
+  - 作業内容を一時退避する ( `stash` )
+  - 直前のコミットに後から追加する ( `commit --amend` )
+  - 別のブランチでの修正を取り込む ( `cherry-pick` )
+  - パッチファイルを作成する ( `diff` )
+  - GitHub issues を活用する
+- 付録: カリキュラム後、自走を行うための書籍 [※ 参照]()
 
 ## `.gitignore` 参照
 
@@ -39,3 +53,9 @@
 ### Gitで不要なファイルを除外する：.gitignoreの完全ガイド
 
 [https://zenn.dev/fumi_mizu/articles/6020666fedea10](https://zenn.dev/fumi_mizu/articles/6020666fedea10)
+
+## カリキュラム後、自走を行うための書籍
+
+### はじめてでもできる GitとGitHubの教科書 - 著:たにぐちまこと
+
+[https://link.amazon/B07hqPD4J](https://link.amazon/B07hqPD4J)
