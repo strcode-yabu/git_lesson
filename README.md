@@ -16,7 +16,7 @@
   - `.gitignore` でファイルを除外する [※ 参照](#gitignore-参照)
   - 変更をリポジトリに反映する ( `add` , `commit` )
   - リポジトリ内の変更を GitHub にアップしてみる ( `push` )
-  - コラム: `README.md` について
+  - コラム: `README.md` について [※ 参照](#readmemd-参照)
 - 基礎発展編 (ブランチ)
   - ブランチを切ってみる ( `branch` )
   - ブランチを切り替えてみる ( `checkout ブランチ名` )
@@ -53,6 +53,12 @@
 ### Gitで不要なファイルを除外する：.gitignoreの完全ガイド
 
 [https://zenn.dev/fumi_mizu/articles/6020666fedea10](https://zenn.dev/fumi_mizu/articles/6020666fedea10)
+
+## `README.md` 参照
+
+### 基本的な書き込みと書式設定の構文 - GitHub Docs
+
+[https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ## カリキュラム後、自走を行うための書籍
 
